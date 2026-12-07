@@ -35,8 +35,9 @@ description: 將已定稿的本專案部落格草稿正式發布；適用於確�
 1. 加入正式的 `date: YYYY-MM-DD`，確定正式 slug
 2. 將 Markdown 移至 `posts/<YYYY-MM-DD-slug>.md`，文章圖片移至同名目錄
 3. 更新內文與 OG 圖的根路徑，移除 TODO、佔位內容、模板註解與空的「參考資料」區塊；保留正文連結與文末實際引用的來源
-4. 依 `README.md` 核對 frontmatter、圖片來源與建置後的圖片處理方式
-5. 執行 `pnpm build`，並逐項確認：
+4. 有 `cover.jpg` 時，在內文開頭加入 `![Cover](/YYYY-MM-DD-slug/cover.jpg)`：位置在 TL;DR 區塊之後、正文第一段之前；沒有 TL;DR 時，直接放在 frontmatter 之後
+5. 依 `README.md` 核對 frontmatter、圖片來源與建置後的圖片處理方式
+6. 執行 `pnpm build`，並逐項確認：
    - 正式文章 HTML、彙整頁、分類頁與標籤頁存在
    - RSS／`feed.xml` 與 sitemap 包含新文章
    - image manifest 記錄正確的來源尺寸與預期 WebP 衍生檔
